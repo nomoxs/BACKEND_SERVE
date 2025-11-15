@@ -1,0 +1,66 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.pnp/
+
+# Build outputs
+dist/
+build/
+out/
+lib/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+.env.local
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*.iml
+
+# TypeORM / ORM configs
+ormconfig.*
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Misc
+*.tgz
+*.seed
+*.pid
+.cache/
+.parcel-cache/
+.sass-cache/
+.turbo/
+
+# Test
+coverage/
+jest.config.js
